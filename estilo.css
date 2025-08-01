@@ -15,9 +15,9 @@ html {
 
 nav {
     display: flex;
-    /* margin-top: 10px; */
+
     background: rgb(245, 235, 220);
-    /* padding: 5px; */
+
     position: fixed;
     width: 100%;
 }
@@ -227,4 +227,70 @@ h3 {
     bottom: 0;
     right: 0;
     object-fit: cover;
+}
+
+@media screen and (max-width: 921px) {
+
+
+    nav {
+        display: flex;
+        background: rgb(245, 235, 220);
+        position: fixed;
+        width: 100%;
+    }
+
+    .hamburguer {
+        height: 200px;
+        width: 80%;
+        object-fit: cover;
+
+    }
+
+    main {
+        padding: 100px;
+        height: auto;
+    }
+
+    .logo {
+        /* display: none; */
+    }
+
+    .animado {
+        display: none;
+        /* flex-direction: column; */
+        /* position: absolute; */
+        /* top: 60px; */
+        /* right: 0; */
+        /* background: #444; */
+        /* width: 200px; */
+        /* padding: 1rem; */
+
+    }
+
+    main {
+        /* padding: 20px; */
+    }
+
+    .Marketing {
+        display: none;
+    }
+
+    .menu {
+        /* font-size: 30px; */
+    }
+
+    .recado {
+        /* font-size: 20px; */
+    }
+
+    .container {
+        /* grid-template-columns: 1fr; */
+        /* margin-top: 50px; */
+    }
+
+    .card {
+        /* margin: 20px; */
+        /* padding: 20px; */
+    }
+
 }
