@@ -1,0 +1,230 @@
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: rgb(244, 234, 218);
+}
+
+html {
+    scroll-behavior: smooth
+}
+
+nav {
+    display: flex;
+    /* margin-top: 10px; */
+    background: rgb(245, 235, 220);
+    /* padding: 5px; */
+    position: fixed;
+    width: 100%;
+}
+
+ul {
+    margin-top: 10px;
+}
+
+.logo {
+    font-weight: 1000;
+    color: rgb(186, 30, 50);
+    font-family: 'Courier New', Courier, monospace;
+    margin-right: 10%;
+    font-size: 30px;
+}
+
+.img-logo {
+
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+
+
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    width: 100%;
+    padding: 20px;
+
+
+}
+
+.animado {
+    position: relative;
+    margin: 0 80px;
+    text-decoration: none;
+    font-size: 20px;
+    color: rgb(80, 35, 20);
+    font-weight: bold;
+    cursor: pointer;
+
+
+
+
+}
+
+.animado::after {
+    content: '';
+    height: 3px;
+    width: 0;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background: #D50000;
+    transition: width 0.5s ease;
+}
+
+a:hover::after {
+    width: 100%;
+}
+
+main {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+    padding: 140px;
+    align-items: center;
+    /* background: rgb(94, 85, 85) */
+}
+
+
+.Marketing {
+
+    font-size: 70px;
+    color: rgb(80, 35, 20);
+}
+
+
+.chamada {
+    text-align: center;
+
+
+}
+
+.menu {
+    font-size: 50px;
+    color: rgb(80, 35, 20);
+    margin-bottom: 20px;
+}
+
+.recado {
+    font-size: 25px;
+    color: rgb(80, 35, 20);
+    margin-bottom: 50px;
+    font-weight: 600;
+    margin-top: 50px;
+}
+
+
+.container {
+
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    margin: 0 auto;
+    width: 100%;
+    max-width: 1200px;
+    margin-top: 100px;
+
+}
+
+
+
+
+
+
+
+.hamburguer {
+
+    height: 550px;
+    width: 100%;
+    object-fit: cover;
+
+
+
+}
+
+
+.card {
+    text-align: center;
+    margin: 40px;
+    border-radius: 20px;
+    padding: 40px;
+    background-color: white
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    background: none;
+    transition: all 0.3s ease;
+}
+
+button:active {
+
+    transform: scale(0.5);
+}
+
+.Preco {
+    font-size: 20px;
+    padding: 10px;
+    font-weight: 300;
+
+}
+
+
+
+
+footer {
+
+    height: 50vh;
+    background: rgb(43, 2, 0);
+    margin-top: 10%;
+}
+
+#eu {
+    color: white;
+    margin-left: 0;
+    text-decoration: none;
+    margin: 31px;
+
+
+}
+
+.informacoes {
+
+    padding: 30px;
+    background: blue !;
+}
+
+.Redes-sociais {
+    margin: 20px;
+
+}
+
+
+h3 {
+    color: white;
+    font-weight: 600;
+    font-size: 30px;
+}
+
+.redes {
+    height: 50px;
+    width: 50px;
+
+}
+
+#fundo {
+    position: fixed;
+    width: 100px;
+    height: 100px;
+    bottom: 0;
+    right: 0;
+    object-fit: cover;
+}
