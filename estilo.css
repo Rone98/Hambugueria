@@ -197,9 +197,12 @@ footer {
 }
 
 .informacoes {
-
+    display: flex;
+    align-items: center;
+    justify-content: center;
     padding: 30px;
     background: blue !;
+    height: 300px;
 }
 
 .Redes-sociais {
@@ -229,46 +232,60 @@ h3 {
     object-fit: cover;
 }
 
+
+
+
 @media screen and (max-width: 921px) {
 
+    .informacoes{
+
+        display: flex;
+        flex-direction: column;
+    }
 
     nav {
         display: flex;
+        justify-content: space-between;
+        align-items: center;
         background: rgb(245, 235, 220);
         position: fixed;
+        top: 0;
+        left: 0;
         width: 100%;
+        padding: 10px 20px;
+        z-index: 1000;
     }
 
     .hamburguer {
-        height: 200px;
-        width: 80%;
-        object-fit: cover;
-
+        height: 40px;
+        width: auto;
+        cursor: pointer;
     }
 
     main {
-        padding: 100px;
+        padding: 80px 20px 20px;
         height: auto;
     }
 
     .logo {
-        /* display: none; */
+        max-height: 40px;
     }
 
     .animado {
         display: none;
-        /* flex-direction: column; */
-        /* position: absolute; */
-        /* top: 60px; */
-        /* right: 0; */
-        /* background: #444; */
-        /* width: 200px; */
-        /* padding: 1rem; */
-
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        right: 10px;
+        background: #444;
+        width: 180px;
+        padding: 1rem;
+        border-radius: 10px;
     }
 
-    main {
-        /* padding: 20px; */
+
+    .animado.active {
+        display: flex;
     }
 
     .Marketing {
@@ -276,21 +293,24 @@ h3 {
     }
 
     .menu {
-        /* font-size: 30px; */
+        font-size: 24px;
     }
 
     .recado {
-        /* font-size: 20px; */
+        font-size: 18px;
+        text-align: center;
     }
 
     .container {
-        /* grid-template-columns: 1fr; */
-        /* margin-top: 50px; */
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin-top: 20px;
     }
 
     .card {
-        /* margin: 20px; */
-        /* padding: 20px; */
+        margin: 10px;
+        padding: 15px;
     }
 
 }
